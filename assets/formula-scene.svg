@@ -1,20 +1,37 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="248.28pt" height="24.075312pt" viewBox="0 0 248.28 24.075312" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="244.28pt" height="23.88pt" viewBox="0 0 244.28 23.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-17T23:31:48.404773</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
  <defs>
   <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 24.075312 
-L 248.28 24.075312 
-L 248.28 0 
+   <path d="M 0 23.88 
+L 244.28 23.88 
+L 244.28 0 
 L 0 0 
-L 0 24.075312 
+L 0 23.88 
 z
 " style="fill: none"/>
   </g>
   <g id="text_1">
-   <!-- $d_{\mathrm{scene}} = \mathrm{MSE}\left(m(\hat{z}_{t+H}),\ m(z_g)\right)$ -->
-   <g style="fill: #13171d" transform="translate(1.44 16.635312) scale(0.2 -0.2)">
+   <!-- $d_{\mathrm{scene}} = \mathrm{MSE}\left(\varphi(\hat{z}_{t+H}),\ \varphi(z_g)\right)$ -->
+   <g style="fill: #13171d" transform="translate(1.44 16.44) scale(0.2 -0.2)">
     <defs>
      <path id="STIXGeneral-Italic-47" d="M 3334 4371 
 L 3373 4333 
@@ -309,51 +326,42 @@ Q 1408 5363 1408 2886
 Q 1408 410 2445 -858 
 z
 " transform="scale(0.015625)"/>
-     <path id="STIXGeneral-Italic-50" d="M 4506 672 
-L 4474 627 
-Q 3981 -58 3552 -58 
-Q 3296 -58 3296 237 
-Q 3296 333 3379 659 
-L 3750 2112 
-Q 3795 2291 3795 2355 
-Q 3795 2413 3756 2451 
-Q 3718 2490 3667 2490 
-Q 3366 2490 2829 1741 
-Q 2592 1408 2457 1072 
-Q 2323 736 2138 0 
-L 1658 0 
-L 1830 595 
-Q 2266 2099 2266 2330 
-Q 2266 2490 2125 2490 
-Q 1965 2490 1702 2237 
-Q 1440 1984 1171 1574 
-Q 1011 1325 899 1043 
-Q 787 762 557 0 
-L 77 0 
-L 352 922 
-Q 704 2093 704 2381 
-Q 704 2522 442 2522 
-L 282 2522 
-L 282 2624 
-L 1318 2822 
-L 1338 2810 
-L 966 1472 
-Q 1798 2822 2374 2822 
-Q 2560 2822 2659 2720 
-Q 2758 2618 2758 2438 
-Q 2758 2195 2502 1466 
-Q 2842 2003 3069 2275 
-Q 3296 2547 3526 2694 
-Q 3731 2822 3930 2822 
-Q 4102 2822 4201 2710 
-Q 4301 2598 4301 2419 
-Q 4301 2336 4282 2240 
-L 3846 634 
-Q 3782 390 3782 346 
-Q 3782 243 3859 243 
-Q 4000 243 4275 582 
-L 4410 749 
-L 4506 672 
+     <path id="STIXGeneral-Italic-215" d="M 1402 64 
+L 1702 1133 
+Q 1792 1459 1894 1712 
+Q 1997 1965 2147 2221 
+Q 2298 2477 2509 2617 
+Q 2720 2758 2970 2758 
+Q 3776 2758 3776 1946 
+Q 3776 1606 3625 1225 
+Q 3475 845 3148 496 
+Q 2822 147 2394 6 
+Q 2144 -70 1850 -70 
+L 1510 -1312 
+L 1018 -1312 
+L 1363 -70 
+Q 832 -70 646 0 
+Q 173 186 173 813 
+Q 173 1306 489 1827 
+Q 806 2349 1274 2618 
+Q 1638 2822 1907 2822 
+L 1907 2720 
+Q 1581 2637 1299 2281 
+Q 1018 1926 864 1481 
+Q 710 1037 710 640 
+Q 710 320 889 192 
+Q 1069 64 1402 64 
+z
+M 2298 1594 
+L 1888 64 
+Q 2150 64 2330 160 
+Q 2688 352 2963 969 
+Q 3238 1587 3238 2099 
+Q 3238 2330 3193 2451 
+Q 3149 2573 3097 2598 
+Q 3046 2624 2963 2624 
+Q 2752 2624 2595 2365 
+Q 2438 2106 2298 1594 
 z
 " transform="scale(0.015625)"/>
      <path id="STIXGeneral-Regular-b" d="M 1946 -1030 
@@ -589,21 +597,21 @@ z
     <use xlink:href="#STIXGeneral-Regular-36" transform="translate(407.369676 0)"/>
     <use xlink:href="#STIXGeneral-Regular-28" transform="translate(462.969621 0)"/>
     <use xlink:href="#STIXSizeOneSym-Regular-4" transform="translate(524.069566 -15.9) scale(0.824517)"/>
-    <use xlink:href="#STIXGeneral-Italic-50" transform="translate(562.650331 0)"/>
-    <use xlink:href="#STIXGeneral-Regular-b" transform="translate(634.850267 0)"/>
-    <use xlink:href="#STIXGeneral-Regular-200" transform="translate(715.46898 4.59375)"/>
-    <use xlink:href="#STIXGeneral-Italic-5d" transform="translate(668.15024 0)"/>
-    <use xlink:href="#STIXGeneral-Italic-57" transform="translate(708.625203 -15) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-e" transform="translate(742.085184 -15) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Italic-2b" transform="translate(804.035141 -15) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-c" transform="translate(859.075096 0)"/>
-    <use xlink:href="#STIXGeneral-Regular-f" transform="translate(892.375069 0)"/>
-    <use xlink:href="#STIXGeneral-Italic-50" transform="translate(970.708038 0)"/>
-    <use xlink:href="#STIXGeneral-Regular-b" transform="translate(1042.907974 0)"/>
-    <use xlink:href="#STIXGeneral-Italic-5d" transform="translate(1076.207947 0)"/>
-    <use xlink:href="#STIXGeneral-Italic-4a" transform="translate(1115.10791 -15) scale(0.7)"/>
-    <use xlink:href="#STIXGeneral-Regular-c" transform="translate(1154.607878 0)"/>
-    <use xlink:href="#STIXSizeOneSym-Regular-5" transform="translate(1187.90785 -15.9) scale(0.824517)"/>
+    <use xlink:href="#STIXGeneral-Italic-215" transform="translate(562.650331 0)"/>
+    <use xlink:href="#STIXGeneral-Regular-b" transform="translate(624.850267 0)"/>
+    <use xlink:href="#STIXGeneral-Regular-200" transform="translate(705.46898 4.59375)"/>
+    <use xlink:href="#STIXGeneral-Italic-5d" transform="translate(658.15024 0)"/>
+    <use xlink:href="#STIXGeneral-Italic-57" transform="translate(698.625203 -15) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-e" transform="translate(732.085184 -15) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-2b" transform="translate(794.035141 -15) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-c" transform="translate(849.075096 0)"/>
+    <use xlink:href="#STIXGeneral-Regular-f" transform="translate(882.375069 0)"/>
+    <use xlink:href="#STIXGeneral-Italic-215" transform="translate(960.708038 0)"/>
+    <use xlink:href="#STIXGeneral-Regular-b" transform="translate(1022.907974 0)"/>
+    <use xlink:href="#STIXGeneral-Italic-5d" transform="translate(1056.207947 0)"/>
+    <use xlink:href="#STIXGeneral-Italic-4a" transform="translate(1095.10791 -15) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-c" transform="translate(1134.607878 0)"/>
+    <use xlink:href="#STIXSizeOneSym-Regular-5" transform="translate(1167.90785 -15.9) scale(0.824517)"/>
    </g>
   </g>
  </g>
